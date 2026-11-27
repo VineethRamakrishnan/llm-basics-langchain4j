@@ -60,7 +60,7 @@ public class StructuredOutputCandidateProfiler {
 	}
 
 	/**
-	 * Errocase getting created manually by adding the max token limit
+	 * Error case getting created manually by adding the max token limit
 	 * @param requestQuery
 	 */
 	private static void mapTheCandidateErrorCase(String requestQuery) {

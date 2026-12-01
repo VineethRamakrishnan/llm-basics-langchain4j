@@ -20,9 +20,13 @@ public class OnboardingAssistant {
 		//Based on the registered tools, its answering the user query with requesting necessary toolcalling invocations
 		executeOnboardingAssistanceTools();
 		
-		
 	}
 	
+	/**
+	 * This tool helps to onboard the employees
+	 * 	- decides the employment eligibility based on interview score
+	 *  - decides the workstation need to be provided
+	 */
 	private static void executeOnboardingAssistanceTools() {
 		
 		String apiKey = System.getenv("OPENAI_API_KEY");

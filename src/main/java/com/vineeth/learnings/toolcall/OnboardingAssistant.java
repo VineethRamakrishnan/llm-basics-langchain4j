@@ -25,7 +25,7 @@ public class OnboardingAssistant {
 	/**
 	 * This tool helps to onboard the employees
 	 * 	- decides the employment eligibility based on interview score
-	 *  - decides the workstation need to be provided
+	 *  - decides the workstation need to be  for them
 	 */
 	private static void executeOnboardingAssistanceTools() {
 		
